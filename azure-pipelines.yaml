@@ -1,0 +1,10 @@
+trigger:
+- main
+
+pool:
+  vmImage: 'ubuntu-latest'
+
+steps:
+- script: |
+    for i in {1..10}; do curl ifconfig.me; echo ""; done
+  displayName: 'Display public ip'
